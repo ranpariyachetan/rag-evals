@@ -33,8 +33,8 @@ for item in golden_data:
     test_cases.append(test_case)
 
 metrics = [
-            ContextualPrecisionMetric(threshold=THRESHOLD, model=JUDGE_MODEL, include_reason=True),
-            ContextualRecallMetric(threshold=THRESHOLD, model=JUDGE_MODEL, include_reason=True)
+            ContextualRecallMetric(threshold=THRESHOLD, model=JUDGE_MODEL, include_reason=True),
+            ContextualPrecisionMetric(threshold=THRESHOLD, model=JUDGE_MODEL, include_reason=True)
         ]
 
 evaluate(
