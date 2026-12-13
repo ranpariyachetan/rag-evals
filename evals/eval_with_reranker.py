@@ -42,7 +42,7 @@ evaluate(
     metrics=metrics,
     hyperparameters={
         "retriever": "reranker",
-        "embedding_model": "text-embedding-3-small",
+        "embedding_model": "text-embedding-3-large",
         "chunk_size": 1000,
         "chunk_overlap": 150,
         "top_k": 5,
